@@ -1,0 +1,9 @@
+https://git-scm.com/install/windows
+
+​​https://streamlit.io/cloud
+
+
+
+git add .
+git commit -m "Explain what you changed"
+git push
